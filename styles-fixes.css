@@ -1,0 +1,186 @@
+/* Targeted evidence, review, and responsive fixes for the existing prototype. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.app-shell,
+.main-content,
+.screen {
+  min-width: 0;
+}
+
+.metric-note {
+  margin-top: 10px;
+  color: #7f8b84;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.period {
+  white-space: nowrap;
+  cursor: default;
+}
+
+.period small {
+  margin-left: 5px;
+  color: #98a29d;
+  font-size: 8px;
+  font-weight: 500;
+}
+
+.not-included {
+  color: #89948e;
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.review-status.recorded {
+  background: #edf2fc;
+  color: #5575a9;
+}
+
+.queue-dot.recorded-dot {
+  background: #7890b9;
+}
+
+@media (max-width: 800px) {
+  .nav-item:not(.active) {
+    display: flex;
+  }
+
+  .nav-item {
+    font-size: 0;
+  }
+
+  .nav-item .nav-count {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .crumb {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .top-actions {
+    flex: 0 0 auto;
+    gap: 7px;
+  }
+
+  .period {
+    border: 0;
+    padding: 5px 2px;
+    font-size: 9px;
+  }
+
+  .period small {
+    display: inline;
+    font-size: 7px;
+  }
+
+  .screen {
+    width: 100%;
+    padding: 20px 11px 24px;
+  }
+
+  .page-heading > div,
+  .notice > div,
+  .metric-card,
+  .panel {
+    min-width: 0;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-label {
+    white-space: normal;
+    line-height: 1.35;
+    min-height: 23px;
+  }
+
+  .metric-foot {
+    justify-content: flex-start;
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters label,
+  .filters select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .table-panel,
+  .table-scroll {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  .compare-grid,
+  .listing-compare {
+    min-width: 0;
+  }
+
+  .compare-box,
+  .listing-old,
+  .listing-new {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .sidebar {
+    width: 50px;
+    padding-right: 5px;
+    padding-left: 5px;
+  }
+
+  .sidebar .nav-item {
+    padding: 10px 2px;
+  }
+
+  .screen {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .topbar {
+    padding-right: 7px;
+    padding-left: 7px;
+  }
+
+  .compare-grid,
+  .listing-compare {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+
+  .compare-arrow,
+  .listing-arrow {
+    display: none;
+  }
+
+  .compare-box {
+    min-height: 0;
+  }
+}
